@@ -1,0 +1,9 @@
+It is imortant to insert a pair of values into admin tables.
+
+It is important to include @admin.com for the admin.
+
+It is important to change the password and the host in the .env file for the database connection.
+
+It is important to intial all the dependencies using "npm i".
+ 
+To start the server you need to run the following code nodemon app.js.

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="card" id="users-btn">Users</div>
+            <div class="card" id="admin-btn">Admins</div>
+            <div class="card" id="payment-summary-btn">Payment Summary</div>
+            <div class="card" id="all-payments-btn">All Payments</div>
+            <div class="card" id="add-admin-btn">Add Admin</div>
+            <div class="card" id="logout" onclick="window.location.href = '/'">logout</div>
+        </div>
+        <div class="content">
+            <div id="users-content" class="content-section">
+                <h2>User Names</h2>
+                <!-- User list will be loaded here -->
+                <div id="class-list"></div>
+                <div id="modifyuser" class="mod-user">
+                  
+                </div>
+            </div>
+            <div id="admin-content" class="content-section">
+                <h2>Admin Names</h2>
+                <!-- User list will be loaded here -->
+                <div id="Admin-list"></div>
+                <div id="modifyadmin" class="mod-user"></div>
+            </div>
+            <div id="payment-summary-content" class="content-section">
+                <h2>Payment Summary</h2>
+                <table id="payment-summary-table">
+                    <thead>
+                        <tr>
+                            <th>Payment Method</th>
+                            <th>Number of Payments</th>
+                        </tr>
+                    </thead>
+                    <tbody id="summary-table">
+
+                    </tbody>
+                </table>
+            </div>
+            <div id="all-payments-content" class="content-section">
+                <h2>All Payments</h2>
+                <!-- All payments details will be loaded here -->
+                <div id="content"></div>
+            </div>
+            <div id="add-admin-content" class="content-section">
+                <div class="admin-section">
+                    <h2 id="ad">Add Admin</h2>
+                    <!-- Form to add admin will be here -->
+                    <div id="content-add">
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <script src="admin.js"></script>
+</body>
+
+</html>
